@@ -20,6 +20,25 @@ We believe good software comes from understanding the problem first, making thou
 
 Current public projects include [One Concept](https://github.com/Coding-Moves/one-concept) in Products, [Diskern](https://github.com/Coding-Moves/diskern) in Open Source, and [Arion OS](https://github.com/Coding-Moves/Arion_OS) in the Lab. The [Coding Moves website](https://codingmoves.com/) groups the rest of the repository catalog by area and labels private source clearly.
 
+### Start with a public project
+
+These are selected public repositories. A public repository is not automatically open source: read its license and contribution guidance before reusing or contributing.
+
+| Area | Project | What it is | Where to start |
+| --- | --- | --- | --- |
+| Products + Open Source | [Awaaz](https://github.com/Coding-Moves/awaaz) | Privacy-first browser read-aloud app for text and ebooks. | [Try Awaaz](https://awaaz.codingmoves.com/) · [contribute](https://github.com/Coding-Moves/awaaz/blob/main/CONTRIBUTING.md) |
+| Products | [One Concept](https://github.com/Coding-Moves/one-concept) | Android learning app for short technical concepts. | [Product page](https://codingmoves.com/products/one-concept/) |
+| Open Source | [Diskern](https://github.com/Coding-Moves/diskern) | Evidence-led desktop disk cleaner. | [Project site](https://coding-moves.github.io/diskern/) |
+| Open Source + Academy | [30 Days, 30 Python Projects](https://github.com/Coding-Moves/30-Days-30-Python-Projects-Beginner-Contributions-Only) | Beginner Python project and contribution challenge. | [Contribution guide](https://github.com/Coding-Moves/30-Days-30-Python-Projects-Beginner-Contributions-Only/blob/main/CONTRIBUTING.md) |
+| Open Source + Academy | [LeetCode Solutions](https://github.com/Coding-Moves/leetcode-solutions-by-codingmoves) | Python data-structure and algorithm practice solutions. | [Repository README](https://github.com/Coding-Moves/leetcode-solutions-by-codingmoves#readme) |
+| Lab | [Arion OS](https://github.com/Coding-Moves/Arion_OS) | Experimental operating-system development and learning project. | [Project README](https://github.com/Coding-Moves/Arion_OS#readme) |
+| Lab | [Maya Assistant](https://github.com/Coding-Moves/maya-assistant) | Personal WhatsApp study-assistant experiment. | [Project README](https://github.com/Coding-Moves/maya-assistant#readme) |
+| Lab + Academy | [Network Security Lab](https://github.com/Coding-Moves/network-security-lab) | Beginner networking and authorized-security learning path. | [Course roadmap](https://github.com/Coding-Moves/network-security-lab/blob/main/ROADMAP.md) |
+| Public publication project | [Machine Intelligence](https://github.com/Coding-Moves/machine-intelligence-app) | Public newsroom system for the NFC IET AI department magazine. | [Public magazine](https://machine-intelligence-app.vercel.app/) |
+| Academy | [BSAI Projects](https://github.com/Coding-Moves/BSAI-Projects) | Semester AI and computer-science coursework with project-level documentation. | [Project directory](https://github.com/Coding-Moves/BSAI-Projects#projects) |
+
+For the complete, current catalog—including clear private-source notices—use the [Coding Moves website](https://codingmoves.com/). Project-specific instructions always take precedence over this organization profile.
+
 | Area | What you will find | Link |
 | --- | --- | --- |
 | **Coding Moves Website** | The main home for the Coding Moves identity, current work, and updates. | [Visit the website](https://codingmoves.com/) |
@@ -168,6 +187,16 @@ The final attribution and its placement depend on the project agreement. Client 
 - **Services:** [Coding Moves Services](https://codingmoves.com/services/)
 - **GitHub organization:** [Coding Moves on GitHub](https://github.com/Coding-Moves)
 - **Project inquiries:** [Services contact form](https://codingmoves.com/services/contact/)
+
+## Keeping this profile accurate
+
+When a public repository is added, renamed, archived, or changes availability, check these places in the same change:
+
+1. Its repository description, homepage, license, and README.
+2. The relevant [Coding Moves website catalog](https://codingmoves.com/) entry and live/demo link, if one exists.
+3. This curated directory, only if the repository is a maintained public project that helps first-time visitors choose where to start.
+
+Do not add a private repository here. Do not label a repository open source unless its license grants those rights. For a security concern, follow the affected repository's `SECURITY.md` or contact route; project-specific reporting guidance takes precedence.
 
 ---
 
